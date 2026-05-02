@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">Portfolio</div>
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <header id="about" class="hero">
+        <div class="hero-content">
+            <img src="profile_male.png" alt="Profile Picture" class="profile-pic" id="profile-img">
+            <h1>Hi, I'm <span class="highlight">Charan Varigonda</span></h1>
+            <p class="bio">A passionate Web Developer focused on creating interactive and beautiful user experiences. I love turning complex problems into simple, beautiful, and intuitive designs.</p>
+            <a href="#contact" class="btn">Get In Touch</a>
+        </div>
+    </header>
+
+    <section id="education" class="section">
+        <h2>Education</h2>
+        <div class="card-container">
+            <div class="card glass">
+                <h3>Bachelor of Science in Computer Science</h3>
+                <p class="subtitle">Tech University | 2019 - 2023</p>
+                <p>Focused on software engineering, web development, and algorithms. Graduated with honors.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="section">
+        <h2>Skills</h2>
+        <div class="skills-container glass">
+            <span class="skill-tag">HTML5</span>
+            <span class="skill-tag">CSS3</span>
+            <span class="skill-tag">JavaScript</span>
+            <span class="skill-tag">React.js</span>
+            <span class="skill-tag">Express/Node.js</span>
+            <span class="skill-tag">MongoDB</span>
+            <span class="skill-tag">Java</span>
+            <span class="skill-tag">Python</span>
+        </div>
+    </section>
+
+    <section id="projects" class="section">
+        <h2>Projects</h2>
+        <div class="card-container">
+            <div class="card glass project-card">
+                <img src="restaurant.png" alt="Restaurant Website" class="project-img">
+                <h3>Restaurant Website</h3>
+                <p>A beautiful, fully responsive restaurant application featuring an appetizing UI, menu browsing, and glassmorphism elements.</p>
+                <div class="project-links">
+                    <a href="#">View Live</a>
+                    <a href="#">Source Code</a>
+                </div>
+            </div>
+            <div class="card glass project-card">
+                <img src="airbnb.png" alt="Airbnb Lookalike" class="project-img">
+                <h3>Airbnb Lookalike</h3>
+                <p>A modern vacation rental platform clone showcasing complex UI components, property listings, and responsive grids.</p>
+                <div class="project-links">
+                    <a href="#">View Live</a>
+                    <a href="#">Source Code</a>
+                </div>
+            </div>
+            <div class="card glass project-card">
+                <img src="dashboard.png" alt="AI Dashboard" class="project-img">
+                <h3>AI Dashboard App</h3>
+                <p>A sleek, dark-mode productivity dashboard with complex data visualizations and an intuitive interface.</p>
+                <div class="project-links">
+                    <a href="#">View Live</a>
+                    <a href="#">Source Code</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section">
+        <h2>Contact Me</h2>
+        <form class="contact-form glass" id="contactForm">
+            <div class="form-group">
+                <label for="name">Name</label>
+                <input type="text" id="name" required placeholder="Your Name">
+            </div>
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" required placeholder="Your Email">
+            </div>
+            <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" rows="5" required placeholder="Your Message"></textarea>
+            </div>
+            <button type="submit" class="btn submit-btn">Send Message</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Charan Varigonda. Built with code and creativity.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
